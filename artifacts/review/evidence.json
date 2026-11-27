@@ -1,0 +1,279 @@
+{
+  "version": "icbhi-review-v2",
+  "device_strata": [
+    {
+      "arm": "mixed",
+      "device": "AKGC417L",
+      "patients": 16,
+      "cycles": 2441,
+      "abnormal_cycles": 1461,
+      "miss_fraction": 0.19233401779603013,
+      "macro_f1": 0.3146090816630091
+    },
+    {
+      "arm": "mixed",
+      "device": "Litt3200",
+      "patients": 1,
+      "cycles": 28,
+      "abnormal_cycles": 21,
+      "miss_fraction": 0.5714285714285714,
+      "macro_f1": 0.28497770345596435
+    },
+    {
+      "arm": "mixed",
+      "device": "LittC2SE",
+      "patients": 23,
+      "cycles": 594,
+      "abnormal_cycles": 247,
+      "miss_fraction": 0.3562753036437247,
+      "macro_f1": 0.34831722491091516
+    },
+    {
+      "arm": "mixed",
+      "device": "Meditron",
+      "patients": 40,
+      "cycles": 962,
+      "abnormal_cycles": 243,
+      "miss_fraction": 0.6748971193415638,
+      "macro_f1": 0.3245155130882641
+    },
+    {
+      "arm": "original",
+      "device": "AKGC417L",
+      "patients": 16,
+      "cycles": 2441,
+      "abnormal_cycles": 1461,
+      "miss_fraction": 0.25564681724845995,
+      "macro_f1": 0.33227868541694194
+    },
+    {
+      "arm": "original",
+      "device": "Litt3200",
+      "patients": 1,
+      "cycles": 28,
+      "abnormal_cycles": 21,
+      "miss_fraction": 0.5476190476190477,
+      "macro_f1": 0.2646153846153846
+    },
+    {
+      "arm": "original",
+      "device": "LittC2SE",
+      "patients": 23,
+      "cycles": 594,
+      "abnormal_cycles": 247,
+      "miss_fraction": 0.3481781376518219,
+      "macro_f1": 0.32643688051282604
+    },
+    {
+      "arm": "original",
+      "device": "Meditron",
+      "patients": 40,
+      "cycles": 962,
+      "abnormal_cycles": 243,
+      "miss_fraction": 0.6069958847736625,
+      "macro_f1": 0.33190289823748875
+    },
+    {
+      "arm": "white",
+      "device": "AKGC417L",
+      "patients": 16,
+      "cycles": 2441,
+      "abnormal_cycles": 1461,
+      "miss_fraction": 0.18548939082819987,
+      "macro_f1": 0.3047839373750436
+    },
+    {
+      "arm": "white",
+      "device": "Litt3200",
+      "patients": 1,
+      "cycles": 28,
+      "abnormal_cycles": 21,
+      "miss_fraction": 0.5238095238095238,
+      "macro_f1": 0.28962121212121217
+    },
+    {
+      "arm": "white",
+      "device": "LittC2SE",
+      "patients": 23,
+      "cycles": 594,
+      "abnormal_cycles": 247,
+      "miss_fraction": 0.39878542510121456,
+      "macro_f1": 0.32567473532654845
+    },
+    {
+      "arm": "white",
+      "device": "Meditron",
+      "patients": 40,
+      "cycles": 962,
+      "abnormal_cycles": 243,
+      "miss_fraction": 0.6646090534979424,
+      "macro_f1": 0.3034685278130897
+    }
+  ],
+  "binary_discrimination": [
+    {
+      "arm": "mixed",
+      "condition": "low",
+      "roc_auc": 0.5554905627075921,
+      "average_precision": 0.5507772308797134,
+      "roc_tpr_at_max_fpr_20": 0.2680505598051652
+    },
+    {
+      "arm": "mixed",
+      "condition": "low_burst",
+      "roc_auc": 0.6448833470742882,
+      "average_precision": 0.6293635397897274,
+      "roc_tpr_at_max_fpr_20": 0.371553170138982
+    },
+    {
+      "arm": "mixed",
+      "condition": "original",
+      "roc_auc": 0.6672519402619091,
+      "average_precision": 0.6470850439221771,
+      "roc_tpr_at_max_fpr_20": 0.3865067127094745
+    },
+    {
+      "arm": "mixed",
+      "condition": "white",
+      "roc_auc": 0.6359087555192052,
+      "average_precision": 0.6241216228204362,
+      "roc_tpr_at_max_fpr_20": 0.36159745891887973
+    },
+    {
+      "arm": "mixed",
+      "condition": "wide_burst",
+      "roc_auc": 0.6544639178599622,
+      "average_precision": 0.6375912589276876,
+      "roc_tpr_at_max_fpr_20": 0.3769369540450848
+    },
+    {
+      "arm": "original",
+      "condition": "low",
+      "roc_auc": 0.5058287113516929,
+      "average_precision": 0.5106090701215062,
+      "roc_tpr_at_max_fpr_20": 0.211919216780157
+    },
+    {
+      "arm": "original",
+      "condition": "low_burst",
+      "roc_auc": 0.60314275713827,
+      "average_precision": 0.5945301710835625,
+      "roc_tpr_at_max_fpr_20": 0.31898218529856487
+    },
+    {
+      "arm": "original",
+      "condition": "original",
+      "roc_auc": 0.6396555386667765,
+      "average_precision": 0.6270481439535451,
+      "roc_tpr_at_max_fpr_20": 0.3611062826935201
+    },
+    {
+      "arm": "original",
+      "condition": "white",
+      "roc_auc": 0.5366525624849604,
+      "average_precision": 0.5144372062132727,
+      "roc_tpr_at_max_fpr_20": 0.21108442948448483
+    },
+    {
+      "arm": "original",
+      "condition": "wide_burst",
+      "roc_auc": 0.6075119618859325,
+      "average_precision": 0.5978262282646093,
+      "roc_tpr_at_max_fpr_20": 0.322823737559717
+    },
+    {
+      "arm": "white",
+      "condition": "low",
+      "roc_auc": 0.5780723188898543,
+      "average_precision": 0.5695348470408111,
+      "roc_tpr_at_max_fpr_20": 0.2745027425305655
+    },
+    {
+      "arm": "white",
+      "condition": "low_burst",
+      "roc_auc": 0.6425597616105623,
+      "average_precision": 0.6298736683068386,
+      "roc_tpr_at_max_fpr_20": 0.3787880659803624
+    },
+    {
+      "arm": "white",
+      "condition": "original",
+      "roc_auc": 0.6718056950024783,
+      "average_precision": 0.6467575231092374,
+      "roc_tpr_at_max_fpr_20": 0.3841075570769788
+    },
+    {
+      "arm": "white",
+      "condition": "white",
+      "roc_auc": 0.6733181462618605,
+      "average_precision": 0.6520882725662724,
+      "roc_tpr_at_max_fpr_20": 0.3953516133740303
+    },
+    {
+      "arm": "white",
+      "condition": "wide_burst",
+      "roc_auc": 0.6589233607690496,
+      "average_precision": 0.6391811409768269,
+      "roc_tpr_at_max_fpr_20": 0.3859899321158844
+    }
+  ],
+  "quality": {
+    "scope": "Screen-only check on original development cycles, using raw samples and the effective input. There are no quality labels.",
+    "by_label": {
+      "Wheeze": {
+        "total": 486,
+        "invalid": 0,
+        "review": 32
+      },
+      "Normal": {
+        "total": 2053,
+        "invalid": 0,
+        "review": 142
+      },
+      "Crackle": {
+        "total": 1186,
+        "invalid": 0,
+        "review": 106
+      },
+      "Both": {
+        "total": 300,
+        "invalid": 0,
+        "review": 16
+      }
+    },
+    "trigger_counts": {
+      "broadband_noise": 3,
+      "possibly_clipped": 293
+    },
+    "fixtures": {
+      "silence": {
+        "state": "invalid",
+        "reason": "signal_too_low",
+        "rms_dbfs": -240.0,
+        "near_clip_fraction": 0.0,
+        "spectral_flatness": null
+      },
+      "white_noise": {
+        "state": "review",
+        "reason": "broadband_noise",
+        "rms_dbfs": -19.940549415182623,
+        "near_clip_fraction": 0.0,
+        "spectral_flatness": 0.9921950101852417
+      },
+      "near_silence": {
+        "state": "invalid",
+        "reason": "signal_too_low",
+        "rms_dbfs": -99.94054963805668,
+        "near_clip_fraction": 0.0,
+        "spectral_flatness": null
+      },
+      "clipped": {
+        "state": "review",
+        "reason": "possibly_clipped",
+        "rms_dbfs": -1.7814781688818757,
+        "near_clip_fraction": 0.45,
+        "spectral_flatness": null
+      }
+    }
+  }
+}

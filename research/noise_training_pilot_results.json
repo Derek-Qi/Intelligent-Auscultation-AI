@@ -1,0 +1,607 @@
+{
+  "protocol": "Exploratory, same patient folds and CNN training schedule in both arms. One training example per base cycle in each arm. The intervention replaces half of the training clips with Gaussian white noise at 10 or 20 dB. The burst family is absent during training.",
+  "labels": [
+    "Normal",
+    "Crackle",
+    "Wheeze",
+    "Both"
+  ],
+  "training_noise_seed": 58103,
+  "evaluation_noise_seed": 23171,
+  "folds": [
+    {
+      "fold": 1,
+      "arm": "clean",
+      "condition": "Original",
+      "patients": 22,
+      "macro_f1": 0.3331439879791879,
+      "confusion_matrix": [
+        [
+          309,
+          209,
+          104,
+          60
+        ],
+        [
+          163,
+          176,
+          54,
+          9
+        ],
+        [
+          72,
+          18,
+          56,
+          36
+        ],
+        [
+          23,
+          36,
+          52,
+          22
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "arm": "clean",
+      "condition": "White 10 dB",
+      "patients": 22,
+      "macro_f1": 0.16025311480215276,
+      "confusion_matrix": [
+        [
+          647,
+          31,
+          0,
+          4
+        ],
+        [
+          401,
+          1,
+          0,
+          0
+        ],
+        [
+          173,
+          6,
+          0,
+          3
+        ],
+        [
+          130,
+          3,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "arm": "clean",
+      "condition": "Low-band burst 10 dB",
+      "patients": 22,
+      "macro_f1": 0.30573728744671874,
+      "confusion_matrix": [
+        [
+          255,
+          199,
+          95,
+          133
+        ],
+        [
+          148,
+          169,
+          49,
+          36
+        ],
+        [
+          63,
+          17,
+          44,
+          58
+        ],
+        [
+          22,
+          37,
+          42,
+          32
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "arm": "white-noise replacement",
+      "condition": "Original",
+      "patients": 22,
+      "macro_f1": 0.33496810758429957,
+      "confusion_matrix": [
+        [
+          321,
+          176,
+          115,
+          70
+        ],
+        [
+          82,
+          248,
+          57,
+          15
+        ],
+        [
+          64,
+          41,
+          34,
+          43
+        ],
+        [
+          17,
+          53,
+          50,
+          13
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "arm": "white-noise replacement",
+      "condition": "White 10 dB",
+      "patients": 22,
+      "macro_f1": 0.30489926566745496,
+      "confusion_matrix": [
+        [
+          412,
+          165,
+          38,
+          67
+        ],
+        [
+          167,
+          204,
+          22,
+          9
+        ],
+        [
+          75,
+          69,
+          18,
+          20
+        ],
+        [
+          39,
+          65,
+          24,
+          5
+        ]
+      ]
+    },
+    {
+      "fold": 1,
+      "arm": "white-noise replacement",
+      "condition": "Low-band burst 10 dB",
+      "patients": 22,
+      "macro_f1": 0.31865030912959075,
+      "confusion_matrix": [
+        [
+          301,
+          135,
+          145,
+          101
+        ],
+        [
+          102,
+          201,
+          56,
+          43
+        ],
+        [
+          63,
+          39,
+          30,
+          50
+        ],
+        [
+          27,
+          35,
+          47,
+          24
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "arm": "clean",
+      "condition": "Original",
+      "patients": 27,
+      "macro_f1": 0.33322440600172487,
+      "confusion_matrix": [
+        [
+          422,
+          170,
+          51,
+          43
+        ],
+        [
+          221,
+          102,
+          37,
+          34
+        ],
+        [
+          55,
+          18,
+          57,
+          20
+        ],
+        [
+          18,
+          9,
+          48,
+          10
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "arm": "clean",
+      "condition": "White 10 dB",
+      "patients": 27,
+      "macro_f1": 0.1778083968228238,
+      "confusion_matrix": [
+        [
+          682,
+          0,
+          2,
+          2
+        ],
+        [
+          392,
+          0,
+          0,
+          2
+        ],
+        [
+          146,
+          0,
+          2,
+          2
+        ],
+        [
+          84,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "arm": "clean",
+      "condition": "Low-band burst 10 dB",
+      "patients": 27,
+      "macro_f1": 0.30684354799025076,
+      "confusion_matrix": [
+        [
+          583,
+          33,
+          53,
+          17
+        ],
+        [
+          316,
+          26,
+          36,
+          16
+        ],
+        [
+          84,
+          3,
+          45,
+          18
+        ],
+        [
+          34,
+          2,
+          38,
+          11
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "arm": "white-noise replacement",
+      "condition": "Original",
+      "patients": 27,
+      "macro_f1": 0.3797382708224123,
+      "confusion_matrix": [
+        [
+          478,
+          123,
+          58,
+          27
+        ],
+        [
+          189,
+          129,
+          53,
+          23
+        ],
+        [
+          72,
+          16,
+          50,
+          12
+        ],
+        [
+          26,
+          14,
+          30,
+          15
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "arm": "white-noise replacement",
+      "condition": "White 10 dB",
+      "patients": 27,
+      "macro_f1": 0.32068012509196836,
+      "confusion_matrix": [
+        [
+          499,
+          91,
+          47,
+          49
+        ],
+        [
+          185,
+          87,
+          56,
+          66
+        ],
+        [
+          73,
+          34,
+          27,
+          16
+        ],
+        [
+          35,
+          16,
+          17,
+          17
+        ]
+      ]
+    },
+    {
+      "fold": 2,
+      "arm": "white-noise replacement",
+      "condition": "Low-band burst 10 dB",
+      "patients": 27,
+      "macro_f1": 0.26956890687031465,
+      "confusion_matrix": [
+        [
+          579,
+          13,
+          80,
+          14
+        ],
+        [
+          291,
+          9,
+          76,
+          18
+        ],
+        [
+          96,
+          1,
+          50,
+          3
+        ],
+        [
+          47,
+          1,
+          31,
+          6
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "arm": "clean",
+      "condition": "Original",
+      "patients": 28,
+      "macro_f1": 0.40978651763710777,
+      "confusion_matrix": [
+        [
+          343,
+          235,
+          52,
+          55
+        ],
+        [
+          66,
+          288,
+          5,
+          31
+        ],
+        [
+          31,
+          63,
+          29,
+          31
+        ],
+        [
+          14,
+          38,
+          4,
+          26
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "arm": "clean",
+      "condition": "White 10 dB",
+      "patients": 28,
+      "macro_f1": 0.1718514801806322,
+      "confusion_matrix": [
+        [
+          685,
+          0,
+          0,
+          0
+        ],
+        [
+          390,
+          0,
+          0,
+          0
+        ],
+        [
+          151,
+          0,
+          0,
+          3
+        ],
+        [
+          82,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "arm": "clean",
+      "condition": "Low-band burst 10 dB",
+      "patients": 28,
+      "macro_f1": 0.38693071418358993,
+      "confusion_matrix": [
+        [
+          399,
+          179,
+          73,
+          34
+        ],
+        [
+          147,
+          205,
+          12,
+          26
+        ],
+        [
+          43,
+          59,
+          33,
+          19
+        ],
+        [
+          27,
+          30,
+          5,
+          20
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "arm": "white-noise replacement",
+      "condition": "Original",
+      "patients": 28,
+      "macro_f1": 0.41954899325820916,
+      "confusion_matrix": [
+        [
+          367,
+          199,
+          80,
+          39
+        ],
+        [
+          83,
+          255,
+          10,
+          42
+        ],
+        [
+          30,
+          43,
+          38,
+          43
+        ],
+        [
+          16,
+          27,
+          11,
+          28
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "arm": "white-noise replacement",
+      "condition": "White 10 dB",
+      "patients": 28,
+      "macro_f1": 0.2790069846685387,
+      "confusion_matrix": [
+        [
+          367,
+          82,
+          13,
+          223
+        ],
+        [
+          84,
+          80,
+          3,
+          223
+        ],
+        [
+          24,
+          35,
+          5,
+          90
+        ],
+        [
+          11,
+          14,
+          1,
+          56
+        ]
+      ]
+    },
+    {
+      "fold": 3,
+      "arm": "white-noise replacement",
+      "condition": "Low-band burst 10 dB",
+      "patients": 28,
+      "macro_f1": 0.35212031698046914,
+      "confusion_matrix": [
+        [
+          445,
+          93,
+          124,
+          23
+        ],
+        [
+          199,
+          94,
+          78,
+          19
+        ],
+        [
+          49,
+          20,
+          58,
+          27
+        ],
+        [
+          32,
+          7,
+          26,
+          17
+        ]
+      ]
+    }
+  ]
+}

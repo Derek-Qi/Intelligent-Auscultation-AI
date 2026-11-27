@@ -1,0 +1,115 @@
+{
+  "cycle": "198_1b5_Tc_mc_AKGC417L#2",
+  "truth": "Wheeze",
+  "start_s": 2.293,
+  "end_s": 5.44,
+  "seed": 901,
+  "index": 2162,
+  "model_version": "icbhi-baselines-v1",
+  "model_hashes": {
+    "mfcc_svm.joblib": "a3e6da46ddfd1877999d31c8d3db2d0cc89d5f295cc5918c8afc9d8f65a7c469",
+    "logmel_cnn.pt": "1e2c76ee9213d800d273b88dadf4253df5aed77413648a76a886a05a6cd5a77b"
+  },
+  "conditions": [
+    {
+      "snr": null,
+      "prediction": {
+        "SVM": {
+          "label": "Normal",
+          "scores": {
+            "Normal": 3.1925178780225343,
+            "Crackle": 2.113122579055448,
+            "Wheeze": 1.0718786577962796,
+            "Both": -0.22770717949613833
+          },
+          "score_type": "decision_margin"
+        },
+        "CNN": {
+          "label": "Wheeze",
+          "scores": {
+            "Normal": 0.07489125430583954,
+            "Crackle": 0.10570313036441803,
+            "Wheeze": 0.6013639569282532,
+            "Both": 0.21804164350032806
+          },
+          "score_type": "softmax"
+        }
+      }
+    },
+    {
+      "snr": 20,
+      "prediction": {
+        "SVM": {
+          "label": "Normal",
+          "scores": {
+            "Normal": 3.230915955728673,
+            "Crackle": 2.1870695683975727,
+            "Wheeze": 0.8283853589902885,
+            "Both": -0.23733967002449438
+          },
+          "score_type": "decision_margin"
+        },
+        "CNN": {
+          "label": "Wheeze",
+          "scores": {
+            "Normal": 0.2940114438533783,
+            "Crackle": 0.28017479181289673,
+            "Wheeze": 0.3523598909378052,
+            "Both": 0.07345391064882278
+          },
+          "score_type": "softmax"
+        }
+      }
+    },
+    {
+      "snr": 10,
+      "prediction": {
+        "SVM": {
+          "label": "Normal",
+          "scores": {
+            "Normal": 3.2573406443615447,
+            "Crackle": 2.242393983404967,
+            "Wheeze": 0.7573306945957327,
+            "Both": -0.2571473135129686
+          },
+          "score_type": "decision_margin"
+        },
+        "CNN": {
+          "label": "Normal",
+          "scores": {
+            "Normal": 0.9116700291633606,
+            "Crackle": 0.0599326565861702,
+            "Wheeze": 0.023558715358376503,
+            "Both": 0.004838680382817984
+          },
+          "score_type": "softmax"
+        }
+      }
+    },
+    {
+      "snr": 0,
+      "prediction": {
+        "SVM": {
+          "label": "Normal",
+          "scores": {
+            "Normal": 3.2662667610801557,
+            "Crackle": 2.239814392292444,
+            "Wheeze": 0.7471690012270237,
+            "Both": -0.257469886479425
+          },
+          "score_type": "decision_margin"
+        },
+        "CNN": {
+          "label": "Normal",
+          "scores": {
+            "Normal": 0.990303099155426,
+            "Crackle": 0.008457256481051445,
+            "Wheeze": 0.0008919325773604214,
+            "Both": 0.00034781324211508036
+          },
+          "score_type": "softmax"
+        }
+      }
+    }
+  ]
+}

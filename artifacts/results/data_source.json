@@ -1,0 +1,22 @@
+{
+  "primary_commit_source": "https://github.com/rafael-andre1/Lung-Sound-Segmentation-ICBHI2017/tree/4ab16f6d13a0dcdf7b778dd9116891c56939c253",
+  "comparison_commit_source": "https://github.com/DelosIndustry/ICBHI-ResNet18-GradCAM/tree/a1a0133ca9e15627f04faf8422b63fd4d46f5d1a",
+  "challenge_page": "https://bhichallenge.med.auth.gr/ICBHI_2017_Challenge",
+  "official_archive_source": "https://bhichallenge.med.auth.gr/sites/default/files/ICBHI_final_database/ICBHI_final_database.zip",
+  "official_split_source": "https://bhichallenge.med.auth.gr/sites/default/files/ICBHI_final_database/ICBHI_challenge_train_test.txt",
+  "official_split_sha256": "5afa11096c3988d8aaefa5164c053c873f718e730fbb286d482f516b01f05c52",
+  "acquisition": "Official split list; waveforms and paired annotations staged from identical pinned Git mirror blobs and a CRC-verified organizer archive prefix.",
+  "transport_note": "The official host TLS certificate was expired in the local environment. A per-request override fetched only publicly available files. A full archive transfer timed out. The mirror is not claimed to be a full direct ZIP verification.",
+  "provenance_check": "All 1,840 WAV/annotation payloads matched the byte size and Git blob SHA-1 present in both pinned repository trees.",
+  "paired_wav_txt_recordings": 920,
+  "pinned_git_trees_manifest_sha256": "b57093f34e4d2f488c9862373acdd7797a8eed141f268d623115039fa4ed5c88",
+  "official_zip_prefix_crosscheck": {
+    "compared_member_payloads": 443,
+    "prefix_bytes": 464814080,
+    "prefix_sha256": "7d4226f958aa01100507c4b7f944ba8a5f0af517fcc24d4550ca6e6960bf6f6d",
+    "comparison": "Members fully contained in the inspected organizer archive prefix were checked by decompression, ZIP CRC, size and Git blob digest."
+  },
+  "reconciled_equipment_suffixes": {
+    "226_1b1_Pl_sc_Meditron": "226_1b1_Pl_sc_LittC2SE"
+  }
+}

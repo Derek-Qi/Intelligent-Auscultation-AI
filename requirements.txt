@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+soundfile==0.14.0
+torch==2.15.0+cpu
+streamlit==1.67.0
+altair==6.3.0
+pandas==3.1.1

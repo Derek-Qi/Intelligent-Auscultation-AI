@@ -1,0 +1,11 @@
+{
+  "cycle": "130_1p2_Ar_mc_AKGC417L#5",
+  "truth": "Both",
+  "decision": {
+    "state": "review",
+    "reason": "normal_review_score",
+    "score": 0.4545551466394685,
+    "threshold": -0.350420747912834,
+    "policy": "icbhi-review-v2"
+  }
+}

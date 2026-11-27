@@ -1,0 +1,232 @@
+{
+  "recordings": 920,
+  "patients": 126,
+  "cycles": 6898,
+  "classes": {
+    "Normal": 3642,
+    "Crackle": 1864,
+    "Wheeze": 886,
+    "Both": 506
+  },
+  "devices_cycles": {
+    "AKGC417L": 4346,
+    "Litt3200": 502,
+    "LittC2SE": 594,
+    "Meditron": 1456
+  },
+  "locations_cycles": {
+    "Al": 1237,
+    "Ar": 1277,
+    "Ll": 604,
+    "Lr": 819,
+    "Pl": 1039,
+    "Pr": 1003,
+    "Tc": 919
+  },
+  "duration_seconds": {
+    "min": 0.1999999999999993,
+    "p25": 1.9319999999999995,
+    "median": 2.536999999999999,
+    "p75": 3.3689999999999998,
+    "p95": 4.591,
+    "max": 16.163
+  },
+  "cycles_longer_than_cap": 119,
+  "official_splits": {
+    "train": {
+      "recordings": 539,
+      "patients": 79,
+      "cycles": 4142,
+      "classes": {
+        "Normal": 2063,
+        "Crackle": 1215,
+        "Wheeze": 501,
+        "Both": 363
+      },
+      "devices_cycles": {
+        "AKGC417L": 2510,
+        "Litt3200": 41,
+        "LittC2SE": 594,
+        "Meditron": 997
+      },
+      "locations_cycles": {
+        "Al": 732,
+        "Ar": 793,
+        "Ll": 374,
+        "Lr": 481,
+        "Pl": 585,
+        "Pr": 591,
+        "Tc": 586
+      },
+      "duration_seconds": {
+        "min": 0.1999999999999993,
+        "p25": 2.015,
+        "median": 2.5239999999999974,
+        "p75": 3.3290000000000006,
+        "p95": 4.814000000000001,
+        "max": 16.163
+      },
+      "cycles_longer_than_cap": 97
+    },
+    "test": {
+      "recordings": 381,
+      "patients": 49,
+      "cycles": 2756,
+      "classes": {
+        "Normal": 1579,
+        "Crackle": 649,
+        "Wheeze": 385,
+        "Both": 143
+      },
+      "devices_cycles": {
+        "AKGC417L": 1836,
+        "Litt3200": 461,
+        "Meditron": 459
+      },
+      "locations_cycles": {
+        "Al": 505,
+        "Ar": 484,
+        "Ll": 230,
+        "Lr": 338,
+        "Pl": 454,
+        "Pr": 412,
+        "Tc": 333
+      },
+      "duration_seconds": {
+        "min": 0.228,
+        "p25": 1.7287500000000007,
+        "median": 2.583,
+        "p75": 3.414999999999999,
+        "p95": 4.3756,
+        "max": 9.217
+      },
+      "cycles_longer_than_cap": 22
+    }
+  },
+  "official_patient_overlap": [
+    156,
+    218
+  ],
+  "excluded_from_training": {
+    "recordings": 13,
+    "patients": 2,
+    "cycles": 117,
+    "classes": {
+      "Normal": 10,
+      "Crackle": 29,
+      "Wheeze": 15,
+      "Both": 63
+    },
+    "devices_cycles": {
+      "AKGC417L": 69,
+      "Litt3200": 13,
+      "Meditron": 35
+    },
+    "locations_cycles": {
+      "Al": 9,
+      "Ar": 36,
+      "Ll": 14,
+      "Lr": 28,
+      "Pl": 8,
+      "Pr": 22
+    },
+    "duration_seconds": {
+      "min": 1.3314000000000004,
+      "p25": 2.2379999999999995,
+      "median": 2.965,
+      "p75": 3.6610000000000014,
+      "p95": 5.385199999999995,
+      "max": 8.736000000000004
+    },
+    "cycles_longer_than_cap": 4
+  },
+  "splits": {
+    "train": {
+      "recordings": 526,
+      "patients": 77,
+      "cycles": 4025,
+      "classes": {
+        "Normal": 2053,
+        "Crackle": 1186,
+        "Wheeze": 486,
+        "Both": 300
+      },
+      "devices_cycles": {
+        "AKGC417L": 2441,
+        "Litt3200": 28,
+        "LittC2SE": 594,
+        "Meditron": 962
+      },
+      "locations_cycles": {
+        "Al": 723,
+        "Ar": 757,
+        "Ll": 360,
+        "Lr": 453,
+        "Pl": 577,
+        "Pr": 569,
+        "Tc": 586
+      },
+      "duration_seconds": {
+        "min": 0.1999999999999993,
+        "p25": 2.0,
+        "median": 2.5239999999999974,
+        "p75": 3.309,
+        "p95": 4.788,
+        "max": 16.163
+      },
+      "cycles_longer_than_cap": 93
+    },
+    "test": {
+      "recordings": 381,
+      "patients": 49,
+      "cycles": 2756,
+      "classes": {
+        "Normal": 1579,
+        "Crackle": 649,
+        "Wheeze": 385,
+        "Both": 143
+      },
+      "devices_cycles": {
+        "AKGC417L": 1836,
+        "Litt3200": 461,
+        "Meditron": 459
+      },
+      "locations_cycles": {
+        "Al": 505,
+        "Ar": 484,
+        "Ll": 230,
+        "Lr": 338,
+        "Pl": 454,
+        "Pr": 412,
+        "Tc": 333
+      },
+      "duration_seconds": {
+        "min": 0.228,
+        "p25": 1.7287500000000007,
+        "median": 2.583,
+        "p75": 3.414999999999999,
+        "p95": 4.3756,
+        "max": 9.217
+      },
+      "cycles_longer_than_cap": 22
+    }
+  },
+  "patient_overlap": [],
+  "raw_audio_hours": 5.492508434114386,
+  "sample_rate_recordings": {
+    "4000": 90,
+    "10000": 6,
+    "44100": 824
+  },
+  "channels_recordings": {
+    "1": 920
+  },
+  "split_sha256": "5afa11096c3988d8aaefa5164c053c873f718e730fbb286d482f516b01f05c52",
+  "filename_corrections": [
+    {
+      "official_list_stem": "226_1b1_Pl_sc_Meditron",
+      "recording_stem": "226_1b1_Pl_sc_LittC2SE"
+    }
+  ],
+  "file_boundary_rounding_adjustments": []
+}

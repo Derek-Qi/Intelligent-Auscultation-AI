@@ -1,0 +1,37 @@
+{
+  "status": "verified",
+  "recording_location": "data/mirror-recordings",
+  "wav_files": 920,
+  "annotation_files": 920,
+  "payload_bytes": 2180888409,
+  "sorted_named_payload_sha256": "4b2a91b04709334f65f469e9dfc0fb2e70e90bee989c9cdee6241e6df252cd8b",
+  "named_payload_hash_protocol": "Lexicographic names. UTF-8 filename, NUL, ASCII size in bytes, NUL, complete file payload; sequentially repeated for every WAV/TXT.",
+  "primary_mirror": {
+    "repo": "rafael-andre1/Lung-Sound-Segmentation-ICBHI2017",
+    "commit": "4ab16f6d13a0dcdf7b778dd9116891c56939c253"
+  },
+  "comparison_mirror": {
+    "repo": "DelosIndustry/ICBHI-ResNet18-GradCAM",
+    "commit": "a1a0133ca9e15627f04faf8422b63fd4d46f5d1a"
+  },
+  "all_payloads_verified": "All 1,840 local files match size and Git blob SHA independently listed by both pinned repository trees.",
+  "organizer_zip_prefix": {
+    "url": "https://bhichallenge.med.auth.gr/sites/default/files/ICBHI_final_database/ICBHI_final_database.zip",
+    "bytes_compared": 464814080,
+    "sha256": "7d4226f958aa01100507c4b7f944ba8a5f0af517fcc24d4550ca6e6960bf6f6d",
+    "complete_payloads_crc_and_git_sha_verified": 443,
+    "payload_differences": 0
+  },
+  "organizer_individual_files_verified": {
+    "226_1b1_Pl_sc_LittC2SE.txt": [
+      "fd3797416bd4e26e5766acbf1e84c67378d6a3d0",
+      183
+    ],
+    "226_1b1_Pl_sc_LittC2SE.wav": [
+      "75446619ac6522fe6272ef222394ae1757be09b0",
+      2646044
+    ]
+  },
+  "organizer_split_sha256": "5afa11096c3988d8aaefa5164c053c873f718e730fbb286d482f516b01f05c52",
+  "verification_local_time": "2026-11-19T21:22:21.737147+08:00"
+}

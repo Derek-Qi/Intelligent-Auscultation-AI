@@ -1,0 +1,131 @@
+{
+  "dataset": "ICBHI 2017 official test recording list",
+  "patients": 49,
+  "cycles": 2756,
+  "model_seed": 2026,
+  "demo_fold": 1,
+  "demo_checkpoint_hashes": {
+    "logmel_cnn.pt": "ae370076ad3a12f81a5f656e6785d52cc2935e442358c100ab5af11aa9aed346",
+    "mfcc_svm.joblib": "06bb47571d40b83a63f18db4b3c9c244725d824d2c0cc17334699ab92e602e6a"
+  },
+  "budget": 0.1,
+  "burst_snr_db": 10,
+  "burst_noise_seeds": [
+    49139,
+    69371
+  ],
+  "conditions": {
+    "original": {
+      "policies": {
+        "original_confidence": {
+          "review_fraction": 0.10014513788098693,
+          "miss_fraction": 0.11299915038232795,
+          "patient_mean_miss_fraction": 0.19909141543349232,
+          "auto_normal_contamination": 0.2753623188405797,
+          "normal_false_alarm": 0.694743508549715,
+          "both_coverage": 0.8881118881118881,
+          "both_recall": 0.23776223776223776
+        },
+        "mixed_confidence": {
+          "review_fraction": 0.10014513788098693,
+          "miss_fraction": 0.12914188615123195,
+          "patient_mean_miss_fraction": 0.2129072763235757,
+          "auto_normal_contamination": 0.2783882783882784,
+          "normal_false_alarm": 0.6637112096263458,
+          "both_coverage": 0.8461538461538461,
+          "both_recall": 0.1958041958041958
+        },
+        "mixed_learned": {
+          "review_fraction": 0.10014513788098693,
+          "miss_fraction": 0.13848768054375532,
+          "patient_mean_miss_fraction": 0.2038365803358703,
+          "auto_normal_contamination": 0.29853479853479853,
+          "normal_false_alarm": 0.6637112096263458,
+          "both_coverage": 0.8601398601398601,
+          "both_recall": 0.1958041958041958
+        },
+        "mixed_locked": {
+          "review_fraction": 0.013062409288824383,
+          "miss_fraction": 0.2259983007646559,
+          "patient_mean_miss_fraction": 0.3307222973900417,
+          "auto_normal_contamination": 0.3384223918575064,
+          "normal_false_alarm": 0.6637112096263458,
+          "both_coverage": 0.965034965034965,
+          "both_recall": 0.1958041958041958
+        }
+      },
+      "comparisons": {
+        "mixed_learned_minus_original_confidence": {
+          "delta": 0.025488530161427367,
+          "ci95": [
+            0.0038103662014769054,
+            0.05224163703485605
+          ]
+        },
+        "mixed_learned_minus_mixed_confidence": {
+          "delta": 0.009345794392523366,
+          "ci95": [
+            -0.004885260025062657,
+            0.023779904306220075
+          ]
+        }
+      }
+    },
+    "wide_burst": {
+      "policies": {
+        "original_confidence": {
+          "review_fraction": 0.10014513788098693,
+          "miss_fraction": 0.24851316907391674,
+          "patient_mean_miss_fraction": 0.3047076101358812,
+          "auto_normal_contamination": 0.36335403726708076,
+          "normal_false_alarm": 0.5873970867637746,
+          "both_coverage": 0.8776223776223776,
+          "both_recall": 0.17132867132867133
+        },
+        "mixed_confidence": {
+          "review_fraction": 0.10014513788098693,
+          "miss_fraction": 0.20475785896346643,
+          "patient_mean_miss_fraction": 0.28844157834354406,
+          "auto_normal_contamination": 0.3204787234042553,
+          "normal_false_alarm": 0.5839138695376821,
+          "both_coverage": 0.8496503496503497,
+          "both_recall": 0.2062937062937063
+        },
+        "mixed_learned": {
+          "review_fraction": 0.10014513788098693,
+          "miss_fraction": 0.20815632965165676,
+          "patient_mean_miss_fraction": 0.3001930108320362,
+          "auto_normal_contamination": 0.3257978723404255,
+          "normal_false_alarm": 0.5839138695376821,
+          "both_coverage": 0.8356643356643356,
+          "both_recall": 0.2062937062937063
+        },
+        "mixed_locked": {
+          "review_fraction": 0.010341074020319304,
+          "miss_fraction": 0.3016142735768904,
+          "patient_mean_miss_fraction": 0.3930319375820288,
+          "auto_normal_contamination": 0.3551775887943972,
+          "normal_false_alarm": 0.5839138695376821,
+          "both_coverage": 0.9790209790209791,
+          "both_recall": 0.2062937062937063
+        }
+      },
+      "comparisons": {
+        "mixed_learned_minus_original_confidence": {
+          "delta": -0.04035683942225998,
+          "ci95": [
+            -0.07317870417207327,
+            0.0022519602448585843
+          ]
+        },
+        "mixed_learned_minus_mixed_confidence": {
+          "delta": 0.003398470688190325,
+          "ci95": [
+            -0.00987080472921434,
+            0.01858069240170255
+          ]
+        }
+      }
+    }
+  }
+}

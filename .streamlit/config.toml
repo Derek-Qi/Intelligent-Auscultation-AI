@@ -1,0 +1,29 @@
+[server]
+address = "127.0.0.1"
+maxUploadSize = 32
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0A6574"
+backgroundColor = "#FAFCFD"
+secondaryBackgroundColor = "#EAF1F5"
+textColor = "#142C41"
+borderColor = "#CDDCE4"
+dataframeHeaderBackgroundColor = "#EAF1F5"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.5rem"
+chartCategoricalColors = ["#2366A3", "#AE541C", "#0A6574", "#704B9E"]
+
+[theme.sidebar]
+primaryColor = "#78D5D3"
+backgroundColor = "#102D41"
+secondaryBackgroundColor = "#1E4156"
+textColor = "#F1F6FA"
+borderColor = "#426379"
