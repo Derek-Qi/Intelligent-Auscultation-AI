@@ -45,6 +45,10 @@ REFERENCE_FPR = 0.20
 
 
 def corrupt(wave, family, snr, seed, index):
+    if family not in FAMILIES:
+        raise ValueError(f"Unknown noise family: {family}")
+    if not np.isfinite(snr) or wave.ndim != 1 or not np.isfinite(wave).all() or not wave.any():
+        raise ValueError("Expected finite SNR and a finite mono signal with nonzero power.")
     if family == "white":
         return add_white_noise(wave, snr, seed, index)
     rng = np.random.default_rng(np.random.SeedSequence([seed, index]))

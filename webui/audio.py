@@ -19,17 +19,23 @@ from webui.shared import DATA_DIR, LABELS, Selection, demo_cycles, label_name, s
 MIN_SEGMENT_S = MIN_SEGMENT_SECONDS
 MAX_AUDIO_S = 120
 MAX_CHANNELS = 8
+MIN_RATE_HZ = 1_000
+MAX_RATE_HZ = 192_000
 
 
 def decode_wav(source: Path | BytesIO) -> tuple[np.ndarray, int, int]:
     with sf.SoundFile(source) as wav:
         if wav.format not in {"WAV", "WAVEX", "RF64"}:
             raise ValueError("请选择实际编码为 WAV 的文件。")
-        if wav.samplerate <= 0 or not (1 <= wav.channels <= MAX_CHANNELS):
-            raise ValueError(f"文件需要有效采样率和 1–{MAX_CHANNELS} 个声道。")
+        if not MIN_RATE_HZ <= wav.samplerate <= MAX_RATE_HZ:
+            raise ValueError(f"采样率需为 {MIN_RATE_HZ:,}–{MAX_RATE_HZ:,} Hz。")
+        if not 1 <= wav.channels <= MAX_CHANNELS:
+            raise ValueError(f"文件需要 1–{MAX_CHANNELS} 个声道。")
         if not (MIN_SEGMENT_S <= wav.frames / wav.samplerate <= MAX_AUDIO_S):
             raise ValueError(f"音频时长需为 {MIN_SEGMENT_S:g}–{MAX_AUDIO_S} 秒。")
         channels = wav.read(dtype="float32", always_2d=True)
+        if len(channels) != wav.frames:
+            raise ValueError("无法完整读取 WAV 音频。")
         if not np.isfinite(channels).all():
             raise ValueError("音频包含无效的采样值。")
         peak = float(np.max(np.abs(channels)))
@@ -51,10 +57,15 @@ def _handle_upload(widget_key: str) -> None:
         return
     try:
         name = Path(upload.name.replace("\\", "/")).name
-        audio = decode_wav(BytesIO(upload.getvalue()))
+        payload = upload.getvalue()
+        if not payload:
+            raise ValueError("文件为空，请选择含音频的 WAV 文件。")
+        audio = decode_wav(BytesIO(payload))
         st.session_state["local_wav"] = (name, upload.file_id, audio)
-    except (OSError, RuntimeError, ValueError) as exc:
+    except ValueError as exc:
         st.session_state["local_wav_error"] = str(exc)
+    except (OSError, RuntimeError):
+        st.session_state["local_wav_error"] = "文件损坏或编码不受支持，请重新选择 WAV 文件。"
 
 
 def _remove_upload() -> None:
@@ -271,7 +282,11 @@ def show(next_page) -> None:
                         "选择 WAV 文件", type=["wav"], key=widget_key,
                         on_change=_handle_upload, args=(widget_key,),
                     )
-                    st.caption(f"最多 32 MB、{MAX_AUDIO_S} 秒。上传内容留在本地运行会话中。")
+                    st.caption(
+                        f"最多 32 MB，{MIN_SEGMENT_S:g}–{MAX_AUDIO_S} 秒，"
+                        f"{MIN_RATE_HZ:,}–{MAX_RATE_HZ:,} Hz，1–{MAX_CHANNELS} 声道。"
+                        "上传内容留在本地运行会话中。"
+                    )
                     file_error = st.session_state.get("local_wav_error")
                     snapshot = st.session_state.get("local_wav")
                     if snapshot is not None:

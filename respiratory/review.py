@@ -40,8 +40,16 @@ def rank_score(ranker, features):
     return (features - ranker["means"]) / ranker["scales"] @ ranker["weights"] + ranker["intercept"]
 
 
+def _validate_budget(scores, rows, fraction):
+    if not 0 <= fraction <= 1:
+        raise ValueError("Review fraction must be between 0 and 1.")
+    if scores.ndim != 1 or rows.shape != scores.shape or not np.isfinite(scores).all():
+        raise ValueError("Expected one finite score for each cycle.")
+
+
 def budget_threshold(scores, candidates, fraction):
     """Pick inclusive threshold with <= fraction of all calibration cycles reviewed."""
+    _validate_budget(scores, candidates, fraction)
     ordered = np.sort(scores[candidates])[::-1]
     slots = min(len(ordered), int(len(scores) * fraction))
     if slots == len(ordered):
@@ -55,6 +63,8 @@ def abnormal_threshold(cnn_normal, truth, false_positive_target):
 
 
 def reviews_at_budget(predictions, scores, fraction):
+    """Rank predicted Normal cycles, using all cycles to set the rounded quota."""
+    _validate_budget(scores, predictions, fraction)
     candidates = np.flatnonzero(predictions == 0)
     slots = min(len(candidates), int(round(len(predictions) * fraction)))
     order = np.argsort(-scores[candidates], kind="stable")
