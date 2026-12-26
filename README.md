@@ -2,6 +2,22 @@
 
 Respiratory Sound Reliability Lab
 
+[三期研究 · 中文](phase-3/docs/portfolio/README_CN.md) · [Phase 3 · English](phase-3/) · [交互结果](https://derekqi.com/zh/projects/respiratory-sound/explore/#phase-3) · [原课程版 v0.1.0](https://github.com/Derek-Qi/Intelligent-Auscultation-AI/releases/tag/v0.1.0)
+
+## 三期研究｜只听 4 秒，能否覆盖一次完整的异常声音？
+
+在 [ICBHI 开发集](phase-3/artifacts/dev_ablation.json)上按患者隔离、留出整种设备。冻结模型每 250 ms 估计事件分数，再用动态规划选出总时长为 4、8 或 12 秒的非重叠片段。对照是同样时长的连续中间窗。
+
+**在独立的 SPRSound 外部验证中，4 秒模型窗命中率为 52.21%，中间窗为 54.82%。** 差值为 −2.61 个百分点，95% 配对区间为 [−14.63, +7.60]。外部验证未能证明模型更好。已在早期研究中使用的 ICBHI 官方测试仅作历史对照。
+
+![SPRSound 外部验证结果，按不同预算比较模型与中间窗](phase-3/artifacts/figures/fig3_external_sprsound.png)
+
+[查看汇总数据](phase-3/artifacts/phase3_results.json) · [复绘五张研究图表](phase-3/reproduce.py) · [English project page](https://derekqi.com/projects/respiratory-sound/explore/#phase-3)
+
+三期目录仅提供汇总结果、方法说明与绘图脚本。原课程应用、操作步骤和发布版本保留如下。
+
+## 课程版 v0.1.0｜周期分类与噪声下的复核
+
 在本地比较两条呼吸音识别路线，并测量在有限回听名额下，多少真实异常周期会被系统自动判为 Normal。项目源自《人工智能》课程 C 组创新应用，使用 ICBHI 2017 标注周期。系统识别 Normal、Crackle、Wheeze 和 Both 四种声学标签，供课程演示与离线研究。
 
 [下载 v0.1.0 课程包](https://github.com/Derek-Qi/Intelligent-Auscultation-AI/releases/tag/v0.1.0) · [English technical report](research/Technical_Report_EN.md) · [中文操作手册](documentation/操作手册_优化版.md)
